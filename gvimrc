@@ -1,13 +1,10 @@
 " Overriding the default font for Linux
 if has("gui_gtk")
-  "set guifont=UbuntuMono\ Nerd\ Font\ Regular\ 14
   set guifont=MesloLGS\ Nerd\ Font\ Regular\ 12
-  set guifontwide=PingFang\ SC\ 12
 endif
 
 " Overriding the default font for Mac
 if has("gui_macvim")
-  "set guifont=Menlo\ for\ Powerline:h16
   set guifont=MesloLGS\ Nerd\ Font:h16
 endif
 
